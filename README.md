@@ -1,4 +1,7 @@
-﻿# Student Grade Calculation System
+DOMINIKI EKARIST SIMKOKO
+   14320099/T.24
+      ICTM_02
+ # Student Grade Calculation System
 
 A PHP-based student grade calculator with frontend UI, backend validation, and record persistence.
 
